@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT. Revtech Multi Mandiri — Industrial Technology Solutions</title>
+  <meta name="description" content="PT. Revtech Multi Mandiri — Penyedia solusi otomasi industri, digitalisasi sistem, control panel, dan pengadaan terpercaya di Indonesia." />
+  <meta property="og:title" content="PT. Revtech Multi Mandiri" />
+  <meta property="og:description" content="Industrial Automation &amp; Technology Solutions Partner" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.revtech.my.id" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PT. Revtech Multi Mandiri","url":"https://www.revtech.my.id","email":"adm.revtech@gmail.com","telephone":"+62-878-2883-4288","description":"Industrial automation, digitalization systems, control panels and trading solutions","address":{"@type":"PostalAddress","addressCountry":"ID"}}</script>
+  <style>
+    :root {
+      --bg:#f7f6f3; --bg2:#efece6; --surface:#ffffff; --surface2:#f3f0eb;
+      --text:#16140f; --text2:#52504a; --text3:#99958d;
+      --accent:#c85f00; --accent2:#e8830f; --gold:#c8962a;
+      --navy:#111827; --navy2:#1e2d47;
+      --border:rgba(22,20,15,0.09); --border2:rgba(22,20,15,0.04);
+      --shadow:0 2px 20px rgba(22,20,15,0.06);
+      --shadow-md:0 8px 40px rgba(22,20,15,0.10);
+      --shadow-lg:0 20px 60px rgba(22,20,15,0.13);
+      --t:0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+    .dark {
+      --bg:#0d0e11; --bg2:#111318; --surface:#181a20; --surface2:#1e2028;
+      --text:#edeae4; --text2:#9e9990; --text3:#5e5a54;
+      --border:rgba(237,234,228,0.07); --border2:rgba(237,234,228,0.03);
+      --shadow:0 2px 20px rgba(0,0,0,0.25);
+      --shadow-md:0 8px 40px rgba(0,0,0,0.35);
+      --shadow-lg:0 20px 60px rgba(0,0,0,0.45);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{font-size:16px}
+    body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden;transition:background var(--t),color var(--t);-webkit-font-smoothing:antialiased}
+    h1,h2,h3,h4,h5{line-height:1.2;font-weight:700}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    button{cursor:pointer;font-family:inherit;border:none;background:none}
+    svg{display:block;flex-shrink:0}
+
+    /* PROGRESS */
+    #progress-bar{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--accent);z-index:9999;transition:width 0.08s linear}
+
+    /* NAVBAR */
+    #navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:24px 0;transition:padding var(--t),background var(--t),box-shadow var(--t)}
+    #navbar.scrolled{padding:14px 0;background:var(--surface);box-shadow:var(--shadow);border-bottom:1px solid var(--border)}
+    .nav-inner{max-width:1280px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:32px}
+    .logo{display:flex;align-items:center;gap:12px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1rem;letter-spacing:-0.01em;color:var(--text)}
+    .logo-mark{width:36px;height:36px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background var(--t)}
+    .dark .logo-mark{background:var(--accent)}
+    .logo-text-main{display:block;line-height:1.1}
+    .logo-text-sub{display:block;font-size:0.6rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-top:1px}
+    .nav-links{display:flex;align-items:center;gap:2px;list-style:none}
+    .nav-links a{padding:7px 16px;border-radius:6px;font-size:0.83rem;font-weight:500;color:var(--text2);letter-spacing:0.01em;transition:color var(--t),background var(--t)}
+    .nav-links a:hover{color:var(--text);background:var(--surface2)}
+    .nav-controls{display:flex;align-items:center;gap:8px}
+    .btn-icon{width:36px;height:36px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text2);display:flex;align-items:center;justify-content:center;transition:all var(--t)}
+    .btn-icon:hover{border-color:var(--text3);color:var(--text)}
+    .btn-lang{height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text2);font-size:0.78rem;font-weight:600;letter-spacing:0.04em;display:flex;align-items:center;gap:6px;transition:all var(--t)}
+    .btn-lang:hover{border-color:var(--text3);color:var(--text)}
+    .btn-cta-nav{height:36px;padding:0 20px;border-radius:8px;background:var(--navy);color:white;font-size:0.83rem;font-weight:600;letter-spacing:0.01em;transition:all var(--t);display:flex;align-items:center;gap:8px}
+    .dark .btn-cta-nav{background:var(--accent)}
+    .btn-cta-nav:hover{opacity:0.85;transform:translateY(-1px)}
+    .menu-btn{display:none}
+    #mobile-drawer{display:none;position:fixed;inset:0;z-index:999}
+    #mobile-drawer.open{display:block}
+    .drawer-overlay{position:absolute;inset:0;background:rgba(0,0,0,0.4);backdrop-filter:blur(3px)}
+    .drawer-panel{position:absolute;top:0;right:0;bottom:0;width:280px;background:var(--surface);padding:80px 24px 32px;display:flex;flex-direction:column;gap:4px;transform:translateX(100%);transition:transform var(--t);box-shadow:var(--shadow-lg)}
+    #mobile-drawer.open .drawer-panel{transform:translateX(0)}
+    .drawer-panel a{padding:11px 16px;border-radius:8px;font-size:0.95rem;font-weight:500;color:var(--text2);transition:all var(--t)}
+    .drawer-panel a:hover{color:var(--text);background:var(--surface2)}
+    .drawer-divider{height:1px;background:var(--border);margin:12px 0}
+    .drawer-controls{display:flex;gap:8px}
+
+    /* LAYOUT */
+    section{padding:112px 0}
+    .container{max-width:1280px;margin:0 auto;padding:0 40px}
+    .kicker{display:inline-flex;align-items:center;gap:10px;font-size:0.7rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+    .kicker::before{content:'';width:20px;height:1px;background:var(--accent)}
+    .section-title{font-family:'Fraunces',serif;font-size:clamp(1.9rem,3.5vw,3rem);font-weight:600;color:var(--text);letter-spacing:-0.02em;margin-bottom:20px;line-height:1.12}
+    .section-desc{font-size:1rem;color:var(--text2);max-width:580px;line-height:1.8;font-weight:400}
+
+    /* HERO */
+    #hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:80px;background:var(--bg)}
+    #hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(var(--border2) 1px,transparent 1px),linear-gradient(90deg,var(--border2) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+    #hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 60% 50%,transparent 40%,var(--bg) 100%);pointer-events:none}
+    .hero-blob{position:absolute;pointer-events:none;will-change:transform;border-radius:50%;filter:blur(120px)}
+    .hero-blob-1{width:700px;height:700px;background:radial-gradient(circle,rgba(200,95,0,0.11),transparent 65%);top:-100px;right:-100px}
+    .hero-blob-2{width:500px;height:500px;background:radial-gradient(circle,rgba(17,24,39,0.07),transparent 65%);bottom:-50px;left:-80px}
+    .geo{position:absolute;pointer-events:none;will-change:transform}
+    .geo-circle{border-radius:50%;border:1px solid var(--border)}
+    .geo-line{background:var(--border)}
+    .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:80px}
+    .hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:0.72rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--text3);background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:6px 14px;margin-bottom:28px}
+    .hero-tag-dot{width:5px;height:5px;border-radius:50%;background:var(--accent);animation:blink 2.5s ease-in-out infinite}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+    .hero-title{font-family:'Fraunces',serif;font-size:clamp(2.8rem,5vw,4.8rem);font-weight:600;line-height:1.08;letter-spacing:-0.03em;margin-bottom:28px;color:var(--text)}
+    .hero-title em{font-style:italic;color:var(--accent)}
+    .hero-desc{font-size:1.05rem;color:var(--text2);line-height:1.85;margin-bottom:44px;max-width:480px;font-weight:400}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn-primary{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:white;border-radius:6px;padding:13px 28px;font-size:0.9rem;font-weight:600;letter-spacing:0.01em;transition:all var(--t)}
+    .dark .btn-primary{background:var(--accent)}
+    .btn-primary:hover{opacity:0.88;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+    .btn-outline{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--text);border:1px solid var(--border);border-radius:6px;padding:13px 28px;font-size:0.9rem;font-weight:600;transition:all var(--t)}
+    .btn-outline:hover{border-color:var(--text2);transform:translateY(-2px)}
+    .hero-metrics{display:flex;gap:40px;margin-top:56px;padding-top:40px;border-top:1px solid var(--border);flex-wrap:wrap}
+    .metric-num{font-family:'Fraunces',serif;font-size:2.4rem;font-weight:600;color:var(--text);line-height:1;letter-spacing:-0.03em;margin-bottom:4px}
+    .metric-num span{color:var(--accent)}
+    .metric-label{font-size:0.78rem;color:var(--text3);font-weight:500;letter-spacing:0.02em}
+    .hero-panel{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:var(--shadow-md);will-change:transform}
+    .hero-panel-header{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+    .hero-panel-title{font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3)}
+    .panel-dots{display:flex;gap:5px}
+    .panel-dot{width:8px;height:8px;border-radius:50%;background:var(--border)}
+    .hero-panel-body{padding:4px 24px 16px}
+    .svc-row{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--border2);cursor:default;transition:all var(--t)}
+    .svc-row:last-child{border-bottom:none;padding-bottom:0}
+    .svc-row:hover .svc-row-arrow{color:var(--accent);transform:translateX(3px)}
+    .svc-row:hover .svc-row-num{color:var(--accent)}
+    .svc-row-num{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:300;color:var(--border);width:36px;flex-shrink:0;line-height:1;transition:color var(--t)}
+    .svc-row-info{flex:1}
+    .svc-row-name{font-size:0.88rem;font-weight:600;color:var(--text);margin-bottom:2px}
+    .svc-row-desc{font-size:0.75rem;color:var(--text3);font-weight:400}
+    .svc-row-arrow{color:var(--text3);transition:all var(--t)}
+    .hero-panel-footer{padding:14px 24px;background:var(--surface2);border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+    .status-row{display:flex;align-items:center;gap:8px}
+    .status-dot{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,0.2);animation:blink 2s infinite}
+    .status-text{font-size:0.72rem;font-weight:600;color:var(--text3);letter-spacing:0.05em}
+
+    /* ABOUT */
+    #about{background:var(--bg2);position:relative;overflow:hidden}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}
+    .vision-block{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:28px;margin-bottom:16px;transition:box-shadow var(--t)}
+    .vision-block:hover{box-shadow:var(--shadow)}
+    .vision-kicker{font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+    .vision-text{font-size:0.9rem;color:var(--text2);line-height:1.75}
+    .mission-list{list-style:none;margin-top:32px;display:flex;flex-direction:column}
+    .mission-item{display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border)}
+    .mission-item:first-child{border-top:1px solid var(--border)}
+    .mission-idx{font-family:'Fraunces',serif;font-size:0.85rem;font-weight:400;color:var(--text3);width:20px;flex-shrink:0;padding-top:2px}
+    .mission-text{font-size:0.88rem;color:var(--text2);line-height:1.7}
+    .about-bg-text{position:absolute;font-family:'Fraunces',serif;font-size:16vw;font-weight:600;color:transparent;-webkit-text-stroke:1px var(--border);white-space:nowrap;pointer-events:none;user-select:none;top:50%;right:-2vw;transform:translateY(-50%);will-change:transform;line-height:1}
+
+    /* SERVICES */
+    #services{background:var(--bg);position:relative;overflow:hidden}
+    .services-header{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:64px}
+    .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+    .svc-card{background:var(--surface);padding:40px;transition:background var(--t);position:relative;overflow:hidden}
+    .svc-card:hover{background:var(--surface2)}
+    .svc-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px}
+    .svc-num{font-family:'Fraunces',serif;font-size:0.78rem;font-weight:400;color:var(--text3);letter-spacing:0.08em}
+    .svc-icon{width:44px;height:44px;border-radius:10px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text2);transition:all var(--t);background:var(--surface)}
+    .svc-card:hover .svc-icon{border-color:var(--accent);color:var(--accent);background:rgba(200,95,0,0.06)}
+    .svc-card h3{font-size:1.05rem;font-weight:700;margin-bottom:12px;color:var(--text)}
+    .svc-card p{font-size:0.85rem;color:var(--text2);line-height:1.75;margin-bottom:24px}
+    .svc-tags{display:flex;flex-wrap:wrap;gap:6px}
+    .svc-tag{font-size:0.68rem;font-weight:600;letter-spacing:0.05em;color:var(--text3);background:var(--surface2);border:1px solid var(--border);border-radius:3px;padding:3px 9px;transition:all var(--t)}
+    .svc-card:hover .svc-tag{color:var(--text2)}
+    .svc-accent{position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease}
+    .svc-card:hover .svc-accent{transform:scaleX(1)}
+
+    /* WHY */
+    #why{background:var(--navy);position:relative;overflow:hidden}
+    .why-kicker{color:var(--gold) !important}
+    .why-kicker::before{background:var(--gold) !important}
+    .why-title{color:#fff}
+    .why-desc{color:rgba(255,255,255,0.5)}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.06);border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);margin-top:64px}
+    .why-card{padding:36px 32px;background:var(--navy);transition:background var(--t)}
+    .why-card:hover{background:rgba(255,255,255,0.04)}
+    .why-icon-box{width:40px;height:40px;border:1px solid rgba(255,255,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:20px;transition:all var(--t)}
+    .why-card:hover .why-icon-box{border-color:var(--gold);background:rgba(212,168,67,0.06)}
+    .why-card h3{font-size:0.92rem;font-weight:700;color:#fff;margin-bottom:10px}
+    .why-card p{font-size:0.82rem;color:rgba(255,255,255,0.45);line-height:1.7}
+    .why-orb{position:absolute;width:600px;height:600px;border-radius:50%;filter:blur(100px);pointer-events:none;background:radial-gradient(circle,rgba(200,95,0,0.12),transparent 65%);top:-100px;right:-100px;will-change:transform}
+
+    /* PROJECTS */
+    #projects{background:var(--bg2);position:relative;overflow:hidden}
+    .proj-header{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:64px}
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .proj-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:all var(--t);will-change:transform}
+    .proj-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+    .proj-thumb{height:200px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .proj-thumb-bg{position:absolute;inset:0;transition:transform 0.6s ease}
+    .proj-card:hover .proj-thumb-bg{transform:scale(1.04)}
+    .proj-thumb-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.18)}
+    .proj-body{padding:24px}
+    .proj-tag{font-size:0.68rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block}
+    .proj-body h3{font-size:0.98rem;font-weight:700;margin-bottom:8px;color:var(--text)}
+    .proj-body p{font-size:0.82rem;color:var(--text2);line-height:1.7}
+
+    /* BRANDS */
+    #brands{background:var(--bg);padding:72px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .brands-label{text-align:center;font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text3);margin-bottom:40px}
+    .brands-wrap{overflow:hidden;position:relative}
+    .brands-wrap::before,.brands-wrap::after{content:'';position:absolute;top:0;bottom:0;width:100px;z-index:1}
+    .brands-wrap::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+    .brands-wrap::after{right:0;background:linear-gradient(-90deg,var(--bg),transparent)}
+    .brands-track{display:flex;width:max-content;animation:ticker 30s linear infinite}
+    @keyframes ticker{to{transform:translateX(-50%)}}
+    .brand-item{padding:0 32px;font-size:0.78rem;font-weight:700;letter-spacing:0.06em;color:var(--text3);white-space:nowrap;border-right:1px solid var(--border);display:flex;align-items:center;height:36px;transition:color var(--t)}
+    .brand-item:hover{color:var(--text2)}
+
+    /* TESTIMONIALS */
+    #testimonials{background:var(--bg)}
+    .testi-header{text-align:center;max-width:560px;margin:0 auto 64px}
+    .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .testi-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:32px;transition:all var(--t);display:flex;flex-direction:column}
+    .testi-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+    .testi-stars{display:flex;gap:3px;margin-bottom:20px}
+    .testi-star{color:var(--gold)}
+    .testi-text{font-size:0.88rem;color:var(--text2);line-height:1.8;flex:1;margin-bottom:24px;font-style:italic}
+    .testi-author{display:flex;align-items:center;gap:12px}
+    .testi-av{width:38px;height:38px;border-radius:50%;background:var(--navy);color:white;display:flex;align-items:center;justify-content:center;font-size:0.78rem;font-weight:700;flex-shrink:0}
+    .dark .testi-av{background:var(--surface2);border:1px solid var(--border)}
+    .testi-name{font-size:0.85rem;font-weight:700;color:var(--text)}
+    .testi-role{font-size:0.73rem;color:var(--text3);margin-top:1px}
+
+    /* CTA */
+    #cta{background:var(--bg2)}
+    .cta-wrap{background:var(--navy);border-radius:16px;padding:80px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center}
+    .cta-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:40px 40px;border-radius:16px;pointer-events:none}
+    .cta-orb{position:absolute;width:400px;height:400px;border-radius:50%;filter:blur(100px);pointer-events:none;background:radial-gradient(circle,rgba(200,95,0,0.2),transparent 65%);right:-80px;top:-80px;will-change:transform}
+    .cta-content{position:relative;z-index:1}
+    .cta-kicker{font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:10px;margin-bottom:20px}
+    .cta-kicker::before{content:'';width:20px;height:1px;background:var(--gold)}
+    .cta-title{font-family:'Fraunces',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:600;color:white;letter-spacing:-0.02em;line-height:1.15;margin-bottom:16px}
+    .cta-desc{font-size:0.95rem;color:rgba(255,255,255,0.5);line-height:1.75;max-width:480px}
+    .cta-btns{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;flex-shrink:0}
+    .btn-white{display:flex;align-items:center;gap:10px;justify-content:center;background:white;color:var(--navy);border-radius:6px;padding:13px 28px;font-size:0.88rem;font-weight:700;transition:all var(--t);white-space:nowrap}
+    .btn-white:hover{opacity:0.9;transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,0,0,0.2)}
+    .btn-ghost{display:flex;align-items:center;gap:10px;justify-content:center;background:transparent;color:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.15);border-radius:6px;padding:13px 28px;font-size:0.88rem;font-weight:600;transition:all var(--t);white-space:nowrap}
+    .btn-ghost:hover{border-color:rgba(255,255,255,0.35);color:white}
+    .cta-contacts{display:flex;gap:32px;flex-wrap:wrap;margin-top:36px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.1);position:relative;z-index:1;grid-column:1/-1}
+    .cta-contact{display:flex;align-items:center;gap:10px;font-size:0.82rem;color:rgba(255,255,255,0.5)}
+    .cta-contact svg{color:var(--gold)}
+    .cta-contact a{color:rgba(255,255,255,0.5);transition:color var(--t)}
+    .cta-contact a:hover{color:white}
+
+    /* FOOTER */
+    footer{background:#0a0b0e;color:rgba(255,255,255,0.4);padding:60px 0 36px}
+    .footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:48px;margin-bottom:56px}
+    .footer-logo-wrap{margin-bottom:16px}
+    .footer-logo-wrap .logo{color:white}
+    .footer-logo-wrap .logo-mark{background:var(--accent)}
+    .footer-desc{font-size:0.82rem;line-height:1.8;max-width:260px}
+    .footer-col h4{font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.7);margin-bottom:18px}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+    .footer-col ul a{font-size:0.82rem;transition:color var(--t)}
+    .footer-col ul a:hover{color:rgba(255,255,255,0.7)}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:28px;display:flex;justify-content:space-between;align-items:center;font-size:0.77rem;flex-wrap:wrap;gap:12px}
+    .footer-bottom a{color:var(--accent)}
+
+    /* ANIMATIONS */
+    .fade-up{opacity:0;transform:translateY(24px);transition:opacity 0.65s ease,transform 0.65s ease}
+    .fade-up.visible{opacity:1;transform:translateY(0)}
+    #spotlight{position:fixed;pointer-events:none;z-index:0;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(200,95,0,0.04) 0%,transparent 65%);transform:translate(-50%,-50%);will-change:left,top}
+    .dark #spotlight{background:radial-gradient(circle,rgba(200,95,0,0.07) 0%,transparent 65%)}
+    #particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+    .particle{position:absolute;border-radius:50%;background:var(--accent);opacity:0;animation:particleRise linear infinite;will-change:transform,opacity}
+    @keyframes particleRise{0%{transform:translateY(100vh);opacity:0}8%{opacity:0.2}92%{opacity:0.05}100%{transform:translateY(-20vh);opacity:0}}
+
+    /* RESPONSIVE */
+    @media(max-width:1024px){
+      .hero-inner,.about-grid,.footer-grid,.cta-wrap{grid-template-columns:1fr}
+      .hero-panel{display:none}
+      .services-header{grid-template-columns:1fr;gap:24px}
+      .services-grid{grid-template-columns:1fr}
+      .why-grid{grid-template-columns:repeat(2,1fr)}
+      .projects-grid{grid-template-columns:repeat(2,1fr)}
+      .testi-grid{grid-template-columns:repeat(2,1fr)}
+      .footer-grid{grid-template-columns:1fr 1fr}
+      .cta-wrap{padding:56px}
+      .cta-contacts{grid-column:1}
+    }
+    @media(max-width:768px){
+      .nav-links,.btn-cta-nav{display:none}
+      .menu-btn{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+      section{padding:80px 0}
+      .container{padding:0 24px}
+      .why-grid,.projects-grid,.testi-grid{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr;gap:28px}
+      .cta-wrap{padding:36px 28px}
+      .hero-metrics{gap:28px}
+      .services-grid{grid-template-columns:1fr}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .particle,#spotlight{display:none !important}
+      .fade-up{opacity:1 !important;transform:none !important}
+      *{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+    }
+  </style>
+</head>
+<body>
+<div id="spotlight" aria-hidden="true"></div>
+<div id="particles" aria-hidden="true"></div>
+<div id="progress-bar" role="progressbar" aria-label="Scroll progress"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="logo" aria-label="PT. Revtech Multi Mandiri">
+      <div class="logo-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3h5.5a3.5 3.5 0 0 1 0 7H3V3Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.5 10L13 15" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div>
+      <div><span class="logo-text-main">REVTECH</span><span class="logo-text-sub">Multi Mandiri</span></div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#about" data-i18n="nav.about">Tentang</a></li>
+      <li><a href="#services" data-i18n="nav.services">Layanan</a></li>
+      <li><a href="#why" data-i18n="nav.why">Keunggulan</a></li>
+      <li><a href="#projects" data-i18n="nav.projects">Proyek</a></li>
+      <li><a href="#testimonials" data-i18n="nav.testi">Testimoni</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="btn-lang" id="lang-toggle" aria-label="Switch language">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span id="lang-label">EN</span>
+      </button>
+      <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme">
+        <svg id="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg id="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a href="#cta" class="btn-cta-nav" data-i18n="nav.contact">
+        <span>Hubungi Kami</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <div class="drawer-panel">
+    <a href="#about" data-i18n="nav.about">Tentang</a>
+    <a href="#services" data-i18n="nav.services">Layanan</a>
+    <a href="#why" data-i18n="nav.why">Keunggulan</a>
+    <a href="#projects" data-i18n="nav.projects">Proyek</a>
+    <a href="#testimonials" data-i18n="nav.testi">Testimoni</a>
+    <a href="#cta" data-i18n="nav.contact">Hubungi Kami</a>
+    <div class="drawer-divider"></div>
+    <div class="drawer-controls">
+      <button class="btn-lang" id="lang-toggle-m">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span id="lang-label-m">EN</span>
+      </button>
+      <button class="btn-icon" id="theme-toggle-m">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero" aria-label="Hero">
+  <div class="hero-blob hero-blob-1" data-parallax="0.28"></div>
+  <div class="hero-blob hero-blob-2" data-parallax="0.14"></div>
+  <div class="geo geo-circle" data-parallax="0.1" style="width:320px;height:320px;top:5%;right:2%;position:absolute;opacity:0.5"></div>
+  <div class="geo geo-circle" data-parallax="0.06" style="width:160px;height:160px;top:14%;right:11%;position:absolute;opacity:0.6"></div>
+  <div class="geo geo-line" data-parallax="0.08" style="width:1px;height:160px;top:20%;right:50%;position:absolute;opacity:0.4"></div>
+  <div class="geo geo-circle" data-parallax="0.16" style="width:70px;height:70px;bottom:20%;left:7%;position:absolute;opacity:0.3"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content" data-parallax-text="0.07">
+        <div class="hero-tag">
+          <div class="hero-tag-dot"></div>
+          <span data-i18n="hero.tag">Mitra Teknologi Industri</span>
+        </div>
+        <h1 class="hero-title">
+          <span data-i18n="hero.t1">Solusi Teknologi</span><br>
+          <em data-i18n="hero.t2">Industri</em><span data-i18n="hero.t3"> Terpercaya</span>
+        </h1>
+        <p class="hero-desc" data-i18n="hero.desc">PT. Revtech Multi Mandiri hadir sebagai mitra strategis dalam otomasi industri, digitalisasi sistem, panel kontrol, dan pengadaan komponen untuk meningkatkan efisiensi dan daya saing bisnis Anda.</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn-primary">
+            <span data-i18n="hero.cta1">Lihat Layanan</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#cta" class="btn-outline" data-i18n="hero.cta2">Hubungi Kami</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric"><div class="metric-num">4<span>+</span></div><div class="metric-label" data-i18n="hero.m1">Layanan Utama</div></div>
+          <div class="metric"><div class="metric-num">50<span>+</span></div><div class="metric-label" data-i18n="hero.m2">Proyek Selesai</div></div>
+          <div class="metric"><div class="metric-num">17<span>+</span></div><div class="metric-label" data-i18n="hero.m3">Brand Partner</div></div>
+        </div>
+      </div>
+      <div class="hero-panel" data-parallax-card="-0.1">
+        <div class="hero-panel-header">
+          <span class="hero-panel-title" data-i18n="panel.title">Ringkasan Layanan</span>
+          <div class="panel-dots"><div class="panel-dot"></div><div class="panel-dot"></div><div class="panel-dot"></div></div>
+        </div>
+        <div class="hero-panel-body">
+          <div class="svc-row">
+            <div class="svc-row-num">01</div>
+            <div class="svc-row-info">
+              <div class="svc-row-name" data-i18n="s1.name">Factory Automation System</div>
+              <div class="svc-row-desc" data-i18n="s1.short">Monitoring &amp; kontrol produksi</div>
+            </div>
+            <svg class="svc-row-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="svc-row">
+            <div class="svc-row-num">02</div>
+            <div class="svc-row-info">
+              <div class="svc-row-name" data-i18n="s2.name">Digitalization System</div>
+              <div class="svc-row-desc" data-i18n="s2.short">Work instruction &amp; check sheet digital</div>
+            </div>
+            <svg class="svc-row-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="svc-row">
+            <div class="svc-row-num">03</div>
+            <div class="svc-row-info">
+              <div class="svc-row-name" data-i18n="s3.name">Control Panel</div>
+              <div class="svc-row-desc" data-i18n="s3.short">Design hingga commissioning</div>
+            </div>
+            <svg class="svc-row-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="svc-row">
+            <div class="svc-row-num">04</div>
+            <div class="svc-row-info">
+              <div class="svc-row-name" data-i18n="s4.name">Trading</div>
+              <div class="svc-row-desc" data-i18n="s4.short">Komponen elektrikal &amp; mekanikal</div>
+            </div>
+            <svg class="svc-row-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+        <div class="hero-panel-footer">
+          <div class="status-row"><div class="status-dot"></div><span class="status-text" data-i18n="panel.status">Menerima Proyek Baru</span></div>
+          <a href="#cta" style="font-size:0.72rem;font-weight:700;color:var(--accent);letter-spacing:0.04em;" data-i18n="panel.cta">Diskusi →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-label="About">
+  <div class="about-bg-text" data-parallax-bg="0.04" aria-hidden="true">REVTECH</div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="about-grid">
+      <div class="fade-up">
+        <div class="kicker" data-i18n="about.kicker">Tentang Kami</div>
+        <h2 class="section-title" data-i18n="about.title">PT. Revtech Multi Mandiri</h2>
+        <p class="section-desc" data-i18n="about.desc">Perusahaan pengadaan barang dan jasa dengan fokus pada solusi otomasi industri, digitalisasi sistem, control panel, dan perdagangan untuk menjawab kebutuhan industri dalam meningkatkan efisiensi, produktivitas, dan kontrol proses.</p>
+        <ul class="mission-list" style="margin-top:40px">
+          <li class="mission-item"><span class="mission-idx">01</span><span class="mission-text" data-i18n="m1">Menyediakan layanan pengadaan barang dan jasa yang berkualitas, profesional, dan tepat waktu</span></li>
+          <li class="mission-item"><span class="mission-idx">02</span><span class="mission-text" data-i18n="m2">Menghadirkan solusi otomasi dan digitalisasi yang efektif dan efisien sesuai kebutuhan pelanggan</span></li>
+          <li class="mission-item"><span class="mission-idx">03</span><span class="mission-text" data-i18n="m3">Meningkatkan produktivitas dan daya saing pelanggan melalui teknologi berkelanjutan</span></li>
+          <li class="mission-item"><span class="mission-idx">04</span><span class="mission-text" data-i18n="m4">Membangun hubungan kerja sama jangka panjang yang saling menguntungkan</span></li>
+        </ul>
+      </div>
+      <div class="fade-up" style="transition-delay:0.15s">
+        <div class="vision-block">
+          <span class="vision-kicker" data-i18n="vk1">Visi</span>
+          <p class="vision-text" data-i18n="vt1">Menjadi perusahaan penyedia solusi teknologi industri dan pengadaan barang dan jasa yang unggul, inovatif, dan terpercaya di tingkat nasional.</p>
+        </div>
+        <div class="vision-block">
+          <span class="vision-kicker" data-i18n="vk2">Komitmen</span>
+          <p class="vision-text" data-i18n="vt2">Didukung SDM profesional dan berpengalaman, PT. Revtech Multi Mandiri berkomitmen menjadi mitra strategis yang andal dan terpercaya bagi pelanggan di berbagai sektor industri.</p>
+        </div>
+        <div class="vision-block">
+          <span class="vision-kicker" data-i18n="vk3">Kualitas</span>
+          <p class="vision-text" data-i18n="vt3">Setiap layanan dan produk melewati standar kualitas ketat untuk mendukung operasional industri secara optimal dan berkelanjutan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" aria-label="Services">
+  <div class="container">
+    <div class="services-header">
+      <div class="fade-up">
+        <div class="kicker" data-i18n="svc.kicker">Layanan Kami</div>
+        <h2 class="section-title" style="margin-bottom:0" data-i18n="svc.title">Solusi Lengkap untuk Industri Anda</h2>
+      </div>
+      <div class="fade-up" style="transition-delay:0.1s">
+        <p class="section-desc" data-i18n="svc.desc">Empat pilar layanan terintegrasi untuk mendukung efisiensi dan pertumbuhan bisnis industri Anda secara menyeluruh.</p>
+      </div>
+    </div>
+    <div class="services-grid fade-up">
+      <div class="svc-card">
+        <div class="svc-card-top">
+          <span class="svc-num">01</span>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="8" cy="10" r="1.5" fill="currentColor"/><path d="M14 10h4M14 13h4"/></svg>
+          </div>
+        </div>
+        <h3 data-i18n="s1.title">Factory Automation System</h3>
+        <p data-i18n="s1.desc">Pemantauan dan pengendalian proses produksi secara real-time untuk meningkatkan efisiensi dan stabilitas operasional.</p>
+        <div class="svc-tags"><span class="svc-tag">Production Monitoring</span><span class="svc-tag">Traceability</span><span class="svc-tag">WMS</span><span class="svc-tag">Utility Monitoring</span></div>
+        <div class="svc-accent"></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-top">
+          <span class="svc-num">02</span>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="12" y2="17"/></svg>
+          </div>
+        </div>
+        <h3 data-i18n="s2.title">Digitalization System</h3>
+        <p data-i18n="s2.desc">Transformasi digital proses produksi melalui Work Instruction Digital dan Digital Check Sheet berbasis tablet interaktif.</p>
+        <div class="svc-tags"><span class="svc-tag">Work Instruction</span><span class="svc-tag">Digital Check Sheet</span><span class="svc-tag">Quality Control</span></div>
+        <div class="svc-accent"></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-top">
+          <span class="svc-num">03</span>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h.01M8 10h.01M8 14h.01M12 6h4M12 10h4M12 14h4"/></svg>
+          </div>
+        </div>
+        <h3 data-i18n="s3.title">Control Panel</h3>
+        <p data-i18n="s3.desc">One Stop Solution — dari Design, Fabrication, Wiring, Testing, hingga Installation dan Commissioning.</p>
+        <div class="svc-tags"><span class="svc-tag">Design</span><span class="svc-tag">Fabrication</span><span class="svc-tag">Installation</span><span class="svc-tag">Commissioning</span></div>
+        <div class="svc-accent"></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-top">
+          <span class="svc-num">04</span>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+        </div>
+        <h3 data-i18n="s4.title">Trading</h3>
+        <p data-i18n="s4.desc">Pengadaan komponen elektrikal dan mekanikal berkualitas dari brand ternama, serta material packaging industrial.</p>
+        <div class="svc-tags"><span class="svc-tag">Electrical Parts</span><span class="svc-tag">Mechanical Parts</span><span class="svc-tag">Packaging</span></div>
+        <div class="svc-accent"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" aria-label="Why choose us">
+  <div class="why-orb" data-parallax="0.05"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="fade-up">
+      <div class="kicker why-kicker" data-i18n="why.kicker">Keunggulan Kami</div>
+      <h2 class="section-title why-title" data-i18n="why.title">Mengapa Memilih Kami</h2>
+      <p class="section-desc why-desc" data-i18n="why.desc">Kami bukan sekadar vendor — kami adalah mitra strategis dengan pendekatan konsultatif, implementasi terencana, dan komitmen jangka panjang.</p>
+    </div>
+    <div class="why-grid fade-up" style="transition-delay:0.1s">
+      <div class="why-card">
+        <div class="why-icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <h3 data-i18n="w1.t">Solusi yang Tepat</h3>
+        <p data-i18n="w1.d">Kami memahami masalah bisnis terlebih dahulu sebelum merekomendasikan solusi teknologi yang paling sesuai.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3 data-i18n="w2.t">Pendekatan Konsultan</h3>
+        <p data-i18n="w2.d">Tim kami bertindak sebagai advisor profesional yang membantu keputusan teknologi terbaik untuk bisnis Anda.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+        <h3 data-i18n="w3.t">Terintegrasi &amp; Scalable</h3>
+        <p data-i18n="w3.d">Solusi modular dan scalable, siap berkembang seiring pertumbuhan bisnis dan mudah diintegrasikan dengan sistem yang ada.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <h3 data-i18n="w4.t">Efisiensi &amp; Kualitas</h3>
+        <p data-i18n="w4.d">Implementasi terbukti meningkatkan OEE, mengurangi pemborosan, dan menjaga konsistensi kualitas produksi.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3 data-i18n="w5.t">Tim Berpengalaman</h3>
+        <p data-i18n="w5.d">Didukung SDM profesional berpengalaman di industri manufaktur, otomasi, dan sistem informasi.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <h3 data-i18n="w6.t">Dukungan Purna Jual</h3>
+        <p data-i18n="w6.d">Komitmen tidak berhenti di serah terima — dukungan teknis dan maintenance pasca-implementasi selalu tersedia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" aria-label="Projects">
+  <div class="about-bg-text" data-parallax-bg="0.04" aria-hidden="true" style="left:-2vw;right:auto">PROYEK</div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="proj-header">
+      <div class="fade-up">
+        <div class="kicker" data-i18n="proj.kicker">Portofolio</div>
+        <h2 class="section-title" style="margin-bottom:0" data-i18n="proj.title">Proyek Unggulan Kami</h2>
+      </div>
+      <p class="section-desc fade-up" style="transition-delay:0.1s;max-width:400px;margin-bottom:0" data-i18n="proj.desc">Hasil nyata yang telah kami selesaikan untuk klien di berbagai sektor industri.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="proj-card fade-up">
+        <div class="proj-thumb">
+          <div class="proj-thumb-bg" style="background:linear-gradient(135deg,#0f1925,#1e3a5f)"></div>
+          <div class="proj-thumb-inner">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.6"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag" data-i18n="pt1">Factory Automation</span>
+          <h3 data-i18n="p1.t">Kernel Weighing System</h3>
+          <p data-i18n="p1.d">Sistem penimbangan otomatis dengan loadcell indicator dan control box untuk akurasi penimbangan kernel di lini produksi.</p>
+        </div>
+      </div>
+      <div class="proj-card fade-up" style="transition-delay:0.1s">
+        <div class="proj-thumb">
+          <div class="proj-thumb-bg" style="background:linear-gradient(135deg,#0f1f14,#1a4028)"></div>
+          <div class="proj-thumb-inner">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="12" y2="17"/></svg>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag" data-i18n="pt2">Digitalisasi</span>
+          <h3 data-i18n="p2.t">Digital Check Sheet System</h3>
+          <p data-i18n="p2.d">Pengecekan assembly digital via tablet dengan foto bukti, rekam data real-time, dan laporan audit otomatis.</p>
+        </div>
+      </div>
+      <div class="proj-card fade-up" style="transition-delay:0.2s">
+        <div class="proj-thumb">
+          <div class="proj-thumb-bg" style="background:linear-gradient(135deg,#1a1005,#3d2800)"></div>
+          <div class="proj-thumb-inner">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.6"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h.01M8 10h.01M8 14h.01M12 6h4M12 10h4M12 14h4"/></svg>
+          </div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag" data-i18n="pt3">Control Panel</span>
+          <h3 data-i18n="p3.t">Custom Control Panel</h3>
+          <p data-i18n="p3.d">Perancangan dan fabrikasi control panel industri dari desain hingga commissioning sesuai standar keamanan internasional.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands" aria-label="Partner brands">
+  <div class="brands-label" data-i18n="brands.label">Partner &amp; Distribusi Brand</div>
+  <div class="brands-wrap">
+    <div class="brands-track">
+      <span class="brand-item">MITSUBISHI ELECTRIC</span><span class="brand-item">OMRON</span><span class="brand-item">IDEC</span><span class="brand-item">CKD</span><span class="brand-item">SMC</span><span class="brand-item">PATLITE</span><span class="brand-item">FUJI ELECTRIC</span><span class="brand-item">MOXA</span><span class="brand-item">PLANET</span><span class="brand-item">TELTONIKA</span><span class="brand-item">SCHNEIDER ELECTRIC</span><span class="brand-item">LS IS</span><span class="brand-item">HAIWELL</span><span class="brand-item">RENATTA</span><span class="brand-item">DEGSON</span><span class="brand-item">ICP DAS</span><span class="brand-item">WEINTEK</span>
+      <span class="brand-item">MITSUBISHI ELECTRIC</span><span class="brand-item">OMRON</span><span class="brand-item">IDEC</span><span class="brand-item">CKD</span><span class="brand-item">SMC</span><span class="brand-item">PATLITE</span><span class="brand-item">FUJI ELECTRIC</span><span class="brand-item">MOXA</span><span class="brand-item">PLANET</span><span class="brand-item">TELTONIKA</span><span class="brand-item">SCHNEIDER ELECTRIC</span><span class="brand-item">LS IS</span><span class="brand-item">HAIWELL</span><span class="brand-item">RENATTA</span><span class="brand-item">DEGSON</span><span class="brand-item">ICP DAS</span><span class="brand-item">WEINTEK</span>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" aria-label="Testimonials">
+  <div class="container">
+    <div class="testi-header fade-up">
+      <div class="kicker" style="justify-content:center" data-i18n="testi.kicker">Testimoni</div>
+      <h2 class="section-title" data-i18n="testi.title">Kata Klien Kami</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-up">
+        <div class="testi-stars">
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testi-text" data-i18n="t1.text">"Tim Revtech sangat profesional dan responsif. Implementasi sistem monitoring produksi berjalan lancar — efisiensi lini kami meningkat signifikan dalam waktu singkat."</p>
+        <div class="testi-author"><div class="testi-av">AP</div><div><div class="testi-name">Andi Prasetyo</div><div class="testi-role" data-i18n="t1.role">Plant Manager — Industri Manufaktur</div></div></div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:0.1s">
+        <div class="testi-stars">
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testi-text" data-i18n="t2.text">"Digital Check Sheet yang diimplementasikan Revtech mengubah cara kami bekerja. Tidak ada lagi dokumen fisik yang hilang — semua data tersimpan rapi dan mudah diaudit."</p>
+        <div class="testi-author"><div class="testi-av">SR</div><div><div class="testi-name">Sari Rahayu</div><div class="testi-role" data-i18n="t2.role">Quality Assurance Manager</div></div></div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:0.2s">
+        <div class="testi-stars">
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="testi-star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testi-text" data-i18n="t3.text">"Control panel yang difabrikasi Revtech melebihi ekspektasi — kualitas terjaga, delivery tepat waktu, dan tim teknis siap mendukung dari commissioning hingga operasional penuh."</p>
+        <div class="testi-author"><div class="testi-av">BW</div><div><div class="testi-name">Budi Wicaksono</div><div class="testi-role" data-i18n="t3.role">Electrical Engineer — Oil &amp; Gas</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" aria-label="Contact">
+  <div class="container">
+    <div class="cta-wrap fade-up">
+      <div class="cta-grid"></div>
+      <div class="cta-orb" data-parallax="0.06"></div>
+      <div class="cta-content">
+        <div class="cta-kicker" data-i18n="cta.kicker">Mari Bekerja Sama</div>
+        <h2 class="cta-title" data-i18n="cta.title">Siap Transformasi Industri Anda?</h2>
+        <p class="cta-desc" data-i18n="cta.desc">Kami siap menjadi partner terpercaya dalam menghadirkan solusi teknologi dan peningkatan proses yang terintegrasi. Hubungi kami untuk konsultasi awal.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="mailto:adm.revtech@gmail.com" class="btn-white">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span data-i18n="cta.email">Kirim Email</span>
+        </a>
+        <a href="tel:+6287828834288" class="btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17.18z"/></svg>
+          <span data-i18n="cta.phone">Hubungi Kami</span>
+        </a>
+      </div>
+      <div class="cta-contacts">
+        <div class="cta-contact">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:adm.revtech@gmail.com">adm.revtech@gmail.com</a>
+        </div>
+        <div class="cta-contact">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17.18z"/></svg>
+          <a href="tel:+6287828834288">+62 878 2883 4288</a>
+        </div>
+        <div class="cta-contact">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <a href="https://www.revtech.my.id" target="_blank" rel="noopener">www.revtech.my.id</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-wrap">
+          <a href="#hero" class="logo">
+            <div class="logo-mark"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3h5.5a3.5 3.5 0 0 1 0 7H3V3Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.5 10L13 15" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+            <div><span class="logo-text-main" style="color:white">REVTECH</span><span class="logo-text-sub">Multi Mandiri</span></div>
+          </a>
+        </div>
+        <p class="footer-desc" data-i18n="footer.desc">Mitra strategis teknologi industri yang andal — solusi otomasi, digitalisasi, dan pengadaan terpercaya untuk bisnis Anda.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="fh1">Layanan</h4>
+        <ul>
+          <li><a href="#services">Factory Automation</a></li>
+          <li><a href="#services">Digitalization System</a></li>
+          <li><a href="#services">Control Panel</a></li>
+          <li><a href="#services">Trading</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="fh2">Perusahaan</h4>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">Tentang</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Proyek</a></li>
+          <li><a href="#why" data-i18n="nav.why">Keunggulan</a></li>
+          <li><a href="#cta" data-i18n="nav.contact">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="fh3">Kontak</h4>
+        <ul>
+          <li><a href="mailto:adm.revtech@gmail.com">adm.revtech@gmail.com</a></li>
+          <li><a href="tel:+6287828834288">+62 878 2883 4288</a></li>
+          <li><a href="https://www.revtech.my.id" target="_blank">www.revtech.my.id</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PT. Revtech Multi Mandiri. <span data-i18n="fr">Hak cipta dilindungi.</span></span>
+      <a href="#hero" data-i18n="fb">Kembali ke atas ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const T={
+  id:{
+    "nav.about":"Tentang","nav.services":"Layanan","nav.why":"Keunggulan","nav.projects":"Proyek","nav.testi":"Testimoni","nav.contact":"Hubungi Kami",
+    "hero.tag":"Mitra Teknologi Industri","hero.t1":"Solusi Teknologi","hero.t2":"Industri","hero.t3":" Terpercaya",
+    "hero.desc":"PT. Revtech Multi Mandiri hadir sebagai mitra strategis dalam otomasi industri, digitalisasi sistem, panel kontrol, dan pengadaan komponen untuk meningkatkan efisiensi dan daya saing bisnis Anda.",
+    "hero.cta1":"Lihat Layanan","hero.cta2":"Hubungi Kami","hero.m1":"Layanan Utama","hero.m2":"Proyek Selesai","hero.m3":"Brand Partner",
+    "panel.title":"Ringkasan Layanan","panel.status":"Menerima Proyek Baru","panel.cta":"Diskusi →",
+    "s1.name":"Factory Automation System","s1.short":"Monitoring & kontrol produksi",
+    "s2.name":"Digitalization System","s2.short":"Work instruction & check sheet digital",
+    "s3.name":"Control Panel","s3.short":"Design hingga commissioning",
+    "s4.name":"Trading","s4.short":"Komponen elektrikal & mekanikal",
+    "about.kicker":"Tentang Kami","about.title":"PT. Revtech Multi Mandiri",
+    "about.desc":"Perusahaan pengadaan barang dan jasa dengan fokus pada solusi otomasi industri, digitalisasi sistem, control panel, dan perdagangan untuk menjawab kebutuhan industri.",
+    "m1":"Menyediakan layanan pengadaan barang dan jasa yang berkualitas, profesional, dan tepat waktu",
+    "m2":"Menghadirkan solusi otomasi dan digitalisasi yang efektif dan efisien sesuai kebutuhan pelanggan",
+    "m3":"Meningkatkan produktivitas dan daya saing pelanggan melalui teknologi berkelanjutan",
+    "m4":"Membangun hubungan kerja sama jangka panjang yang saling menguntungkan",
+    "vk1":"Visi","vt1":"Menjadi perusahaan penyedia solusi teknologi industri dan pengadaan barang dan jasa yang unggul, inovatif, dan terpercaya di tingkat nasional.",
+    "vk2":"Komitmen","vt2":"Didukung SDM profesional dan berpengalaman, kami berkomitmen menjadi mitra strategis yang andal bagi pelanggan di berbagai sektor industri.",
+    "vk3":"Kualitas","vt3":"Setiap layanan dan produk melewati standar kualitas ketat untuk mendukung operasional industri secara optimal dan berkelanjutan.",
+    "svc.kicker":"Layanan Kami","svc.title":"Solusi Lengkap untuk Industri Anda","svc.desc":"Empat pilar layanan terintegrasi untuk mendukung efisiensi dan pertumbuhan bisnis industri Anda.",
+    "s1.title":"Factory Automation System","s1.desc":"Pemantauan dan pengendalian proses produksi secara real-time untuk meningkatkan efisiensi dan stabilitas operasional.",
+    "s2.title":"Digitalization System","s2.desc":"Transformasi digital proses produksi melalui Work Instruction Digital dan Digital Check Sheet berbasis tablet interaktif.",
+    "s3.title":"Control Panel","s3.desc":"One Stop Solution — dari Design, Fabrication, Wiring, Testing, hingga Installation dan Commissioning.",
+    "s4.title":"Trading","s4.desc":"Pengadaan komponen elektrikal dan mekanikal berkualitas dari brand ternama, serta material packaging industrial.",
+    "why.kicker":"Keunggulan Kami","why.title":"Mengapa Memilih Kami","why.desc":"Kami bukan sekadar vendor — mitra strategis dengan pendekatan konsultatif, implementasi terencana, dan komitmen jangka panjang.",
+    "w1.t":"Solusi yang Tepat","w1.d":"Kami memahami masalah bisnis terlebih dahulu sebelum merekomendasikan solusi teknologi yang paling sesuai.",
+    "w2.t":"Pendekatan Konsultan","w2.d":"Tim kami bertindak sebagai advisor profesional yang membantu keputusan teknologi terbaik untuk bisnis Anda.",
+    "w3.t":"Terintegrasi & Scalable","w3.d":"Solusi modular dan scalable, siap berkembang seiring pertumbuhan bisnis dan mudah diintegrasikan.",
+    "w4.t":"Efisiensi & Kualitas","w4.d":"Terbukti meningkatkan OEE, mengurangi pemborosan, dan menjaga konsistensi kualitas produksi.",
+    "w5.t":"Tim Berpengalaman","w5.d":"Didukung SDM profesional berpengalaman di industri manufaktur, otomasi, dan sistem informasi.",
+    "w6.t":"Dukungan Purna Jual","w6.d":"Komitmen tidak berhenti di serah terima — dukungan teknis dan maintenance pasca-implementasi selalu tersedia.",
+    "proj.kicker":"Portofolio","proj.title":"Proyek Unggulan Kami","proj.desc":"Hasil nyata yang telah kami selesaikan untuk klien di berbagai sektor industri.",
+    "pt1":"Factory Automation","pt2":"Digitalisasi","pt3":"Control Panel",
+    "p1.t":"Kernel Weighing System","p1.d":"Sistem penimbangan otomatis dengan loadcell indicator dan control box untuk akurasi penimbangan kernel di lini produksi.",
+    "p2.t":"Digital Check Sheet System","p2.d":"Pengecekan assembly digital via tablet dengan foto bukti, rekam data real-time, dan laporan audit otomatis.",
+    "p3.t":"Custom Control Panel","p3.d":"Perancangan dan fabrikasi control panel industri dari desain hingga commissioning sesuai standar internasional.",
+    "brands.label":"Partner & Distribusi Brand",
+    "testi.kicker":"Testimoni","testi.title":"Kata Klien Kami",
+    "t1.text":'"Tim Revtech sangat profesional dan responsif. Implementasi sistem monitoring produksi berjalan lancar — efisiensi lini kami meningkat signifikan dalam waktu singkat."',
+    "t1.role":"Plant Manager — Industri Manufaktur",
+    "t2.text":'"Digital Check Sheet yang diimplementasikan Revtech mengubah cara kami bekerja. Tidak ada lagi dokumen fisik yang hilang — semua data tersimpan rapi dan mudah diaudit."',
+    "t2.role":"Quality Assurance Manager",
+    "t3.text":'"Control panel yang difabrikasi Revtech melebihi ekspektasi — kualitas terjaga, delivery tepat waktu, dan tim teknis siap mendukung dari commissioning hingga operasional penuh."',
+    "t3.role":"Electrical Engineer — Oil & Gas",
+    "cta.kicker":"Mari Bekerja Sama","cta.title":"Siap Transformasi Industri Anda?","cta.desc":"Kami siap menjadi partner terpercaya dalam menghadirkan solusi teknologi dan peningkatan proses yang terintegrasi. Hubungi kami untuk konsultasi awal.",
+    "cta.email":"Kirim Email","cta.phone":"Hubungi Kami",
+    "footer.desc":"Mitra strategis teknologi industri yang andal — solusi otomasi, digitalisasi, dan pengadaan terpercaya.",
+    "fh1":"Layanan","fh2":"Perusahaan","fh3":"Kontak","fr":"Hak cipta dilindungi.","fb":"Kembali ke atas ↑"
+  },
+  en:{
+    "nav.about":"About","nav.services":"Services","nav.why":"Why Us","nav.projects":"Projects","nav.testi":"Testimonials","nav.contact":"Contact Us",
+    "hero.tag":"Industrial Technology Partner","hero.t1":"Industrial","hero.t2":"Technology","hero.t3":" Solutions",
+    "hero.desc":"PT. Revtech Multi Mandiri is your strategic partner for industrial automation, digitalization systems, control panels, and component procurement — boosting your operational efficiency and competitiveness.",
+    "hero.cta1":"Explore Services","hero.cta2":"Contact Us","hero.m1":"Core Services","hero.m2":"Projects Done","hero.m3":"Brand Partners",
+    "panel.title":"Service Overview","panel.status":"Accepting New Projects","panel.cta":"Discuss →",
+    "s1.name":"Factory Automation System","s1.short":"Production monitoring & control",
+    "s2.name":"Digitalization System","s2.short":"Digital work instructions & check sheets",
+    "s3.name":"Control Panel","s3.short":"Design to commissioning",
+    "s4.name":"Trading","s4.short":"Electrical & mechanical components",
+    "about.kicker":"About Us","about.title":"PT. Revtech Multi Mandiri",
+    "about.desc":"A company specializing in procurement, with a focus on industrial automation, digitalization systems, control panels, and trading to improve efficiency, productivity, and process control.",
+    "m1":"Provide high-quality, professional, and timely procurement of goods and services",
+    "m2":"Deliver effective automation and digitalization solutions tailored to customer needs",
+    "m3":"Enhance customer productivity and competitiveness through sustainable technology",
+    "m4":"Build long-term mutually beneficial partnerships",
+    "vk1":"Vision","vt1":"To become the leading, innovative, and trusted provider of industrial technology solutions and procurement services at a national level.",
+    "vk2":"Commitment","vt2":"Backed by professional and experienced personnel, we are committed to being a reliable and trusted strategic partner for customers across various industrial sectors.",
+    "vk3":"Quality","vt3":"Every service and product goes through rigorous quality standards to optimally support industrial operations.",
+    "svc.kicker":"Our Services","svc.title":"Complete Solutions for Your Industry","svc.desc":"Four integrated service pillars to support the efficiency and growth of your industrial business.",
+    "s1.title":"Factory Automation System","s1.desc":"Real-time production process monitoring and control to improve efficiency and operational stability.",
+    "s2.title":"Digitalization System","s2.desc":"Digital transformation through Digital Work Instructions and Digital Check Sheets on interactive tablets.",
+    "s3.title":"Control Panel","s3.desc":"One Stop Solution — from Design, Fabrication, Wiring, Testing, through Installation and Commissioning.",
+    "s4.title":"Trading","s4.desc":"Quality electrical & mechanical components from top brands, plus industrial packaging materials.",
+    "why.kicker":"Why Revtech","why.title":"Why Choose Us","why.desc":"More than a vendor — a strategic partner with a consultative approach, planned implementation, and long-term commitment.",
+    "w1.t":"The Right Solution","w1.d":"We understand your business problem first before recommending the most suitable technology solution.",
+    "w2.t":"Consultant Approach","w2.d":"Our team acts as a professional advisor helping you make the best technology decisions.",
+    "w3.t":"Integrated & Scalable","w3.d":"Modular and scalable solutions, designed to grow with your business and integrate easily.",
+    "w4.t":"Efficiency & Quality","w4.d":"Proven to improve OEE, reduce waste, and maintain production quality consistency.",
+    "w5.t":"Experienced Team","w5.d":"Backed by professionals experienced in manufacturing, automation, and information systems.",
+    "w6.t":"After-Sales Support","w6.d":"Our commitment continues after handover — technical support and maintenance always available.",
+    "proj.kicker":"Portfolio","proj.title":"Our Featured Projects","proj.desc":"Real results we've delivered for clients across various industrial sectors.",
+    "pt1":"Factory Automation","pt2":"Digitalization","pt3":"Control Panel",
+    "p1.t":"Kernel Weighing System","p1.d":"Automated weighing system with loadcell indicator and control box for accurate kernel weighing on the production line.",
+    "p2.t":"Digital Check Sheet System","p2.d":"Assembly digital check via tablet with photo evidence, real-time data recording, and automatic audit reports.",
+    "p3.t":"Custom Control Panel","p3.d":"Industrial control panel design and fabrication from design through commissioning, per international safety standards.",
+    "brands.label":"Our Partner Brands",
+    "testi.kicker":"Testimonials","testi.title":"What Our Clients Say",
+    "t1.text":'"The Revtech team was very professional and responsive. The production monitoring implementation went smoothly — our line efficiency improved significantly in a short time."',
+    "t1.role":"Plant Manager — Manufacturing Industry",
+    "t2.text":'"The Digital Check Sheet implemented by Revtech changed the way we work. No more lost physical documents — all data stored neatly and easily auditable anytime."',
+    "t2.role":"Quality Assurance Manager",
+    "t3.text":'"The control panel fabricated by Revtech exceeded our expectations — quality maintained, on-time delivery, and the technical team was ready to support from commissioning to full operation."',
+    "t3.role":"Electrical Engineer — Oil & Gas",
+    "cta.kicker":"Let's Work Together","cta.title":"Ready to Transform Your Industry?","cta.desc":"We're ready to be your trusted partner in delivering integrated technology solutions and process improvements. Contact us for an initial consultation.",
+    "cta.email":"Send Email","cta.phone":"Call Us",
+    "footer.desc":"Reliable industrial technology strategic partner — delivering trusted automation, digitalization, and procurement solutions.",
+    "fh1":"Services","fh2":"Company","fh3":"Contact","fr":"All rights reserved.","fb":"Back to top ↑"
+  }
+};
+
+let lang=localStorage.getItem('lang')||'id';
+let dark=localStorage.getItem('theme')==='dark'||(!localStorage.getItem('theme')&&window.matchMedia('(prefers-color-scheme:dark)').matches);
+
+function applyTheme(){
+  document.documentElement.classList.toggle('dark',dark);
+  document.getElementById('icon-sun').style.display=dark?'none':'block';
+  document.getElementById('icon-moon').style.display=dark?'block':'none';
+  localStorage.setItem('theme',dark?'dark':'light');
+}
+function applyLang(){
+  const t=T[lang];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const v=t[el.dataset.i18n];if(v!==undefined)el.textContent=v;});
+  const nx=lang==='id'?'EN':'ID';
+  document.getElementById('lang-label').textContent=nx;
+  document.getElementById('lang-label-m').textContent=nx;
+  document.documentElement.lang=lang;
+  localStorage.setItem('lang',lang);
+}
+
+const pb=document.getElementById('progress-bar');
+const nb=document.getElementById('navbar');
+function onScroll(){
+  const s=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+  pb.style.width=(s/h*100)+'%';
+  nb.classList.toggle('scrolled',s>50);
+}
+function drawerToggle(open){
+  const d=document.getElementById('mobile-drawer'),b=document.getElementById('menu-btn');
+  d.classList.toggle('open',open);b.setAttribute('aria-expanded',open);
+  document.body.style.overflow=open?'hidden':'';
+}
+
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+
+const noM=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+const mob=()=>window.innerWidth<768;
+let raf=false;
+
+const blobs=document.querySelectorAll('.hero-blob');
+const heroTxt=document.querySelector('[data-parallax-text]');
+const heroCard=document.querySelector('[data-parallax-card]');
+const pEls=[...document.querySelectorAll('[data-parallax]')];
+const bgTxts=[...document.querySelectorAll('[data-parallax-bg]')];
+const geos=[...document.querySelectorAll('.geo')];
+
+function runParallax(){
+  if(noM||mob())return;
+  const sy=window.scrollY;
+  if(blobs[0])blobs[0].style.transform=`translateY(${sy*0.28}px)`;
+  if(blobs[1])blobs[1].style.transform=`translateY(${sy*0.14}px)`;
+  if(heroTxt)heroTxt.style.transform=`translateY(${sy*parseFloat(heroTxt.dataset.parallaxText)}px)`;
+  if(heroCard)heroCard.style.transform=`translateY(${sy*parseFloat(heroCard.dataset.parallaxCard)}px)`;
+  pEls.forEach(el=>{
+    const r=el.getBoundingClientRect();
+    const dist=(r.top+r.height/2+sy)-(sy+window.innerHeight/2);
+    el.style.transform=`translateY(${dist*parseFloat(el.dataset.parallax)}px)`;
+  });
+  bgTxts.forEach(el=>{
+    const sp=parseFloat(el.dataset.parallaxBg);
+    const r=el.getBoundingClientRect();
+    const dist=(r.top+r.height/2+sy)-(sy+window.innerHeight/2);
+    el.style.transform=`translateY(calc(-50% + ${dist*sp}px)) translateX(${sy*sp*0.25}px)`;
+  });
+  geos.forEach((g,i)=>{const s=(i%3+1)*0.06;g.style.transform=`translateY(${sy*s}px)`;});
+  raf=false;
+}
+window.addEventListener('scroll',()=>{onScroll();if(!raf){raf=true;requestAnimationFrame(runParallax);}},{passive:true});
+
+let mx=0,my=0,cx=0,cy=0;
+const sp=document.getElementById('spotlight');
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+function animMouse(){
+  cx+=(mx-cx)*0.06;cy+=(my-cy)*0.06;
+  if(sp){sp.style.left=cx+'px';sp.style.top=cy+'px';}
+  if(!noM&&!mob()){
+    const nx=(mx/window.innerWidth-0.5),ny=(my/window.innerHeight-0.5);
+    geos.forEach((g,i)=>{const d=(i%4+1)*8;g.style.marginLeft=`${nx*d}px`;g.style.marginTop=`${ny*d}px`;});
+  }
+  requestAnimationFrame(animMouse);
+}
+animMouse();
+
+function tilt(sel,max,sc){
+  if(noM||mob())return;
+  document.querySelectorAll(sel).forEach(c=>{
+    c.addEventListener('mousemove',e=>{
+      const r=c.getBoundingClientRect();
+      const rx=-((e.clientY-r.top-r.height/2)/(r.height/2))*max;
+      const ry=((e.clientX-r.left-r.width/2)/(r.width/2))*max;
+      c.style.transform=`perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) scale(${sc})`;
+    });
+    c.addEventListener('mouseleave',()=>{c.style.transform='';});
+  });
+}
+tilt('.svc-card',5,1.02);tilt('.proj-card',7,1.03);tilt('.why-card',4,1.02);tilt('.testi-card',3,1.01);
+
+if(!noM){
+  const pc=document.getElementById('particles');
+  for(let i=0;i<12;i++){
+    const p=document.createElement('div');p.className='particle';
+    const sz=Math.random()*3+1.5;
+    p.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;animation-duration:${Math.random()*18+14}s;animation-delay:-${Math.random()*22}s;opacity:0;`;
+    pc.appendChild(p);
+  }
+}
+
+document.getElementById('theme-toggle').addEventListener('click',()=>{dark=!dark;applyTheme();});
+document.getElementById('theme-toggle-m').addEventListener('click',()=>{dark=!dark;applyTheme();});
+document.getElementById('lang-toggle').addEventListener('click',()=>{lang=lang==='id'?'en':'id';applyLang();});
+document.getElementById('lang-toggle-m').addEventListener('click',()=>{lang=lang==='id'?'en':'id';applyLang();});
+document.getElementById('menu-btn').addEventListener('click',()=>drawerToggle(true));
+document.getElementById('drawer-overlay').addEventListener('click',()=>drawerToggle(false));
+document.querySelectorAll('#mobile-drawer a').forEach(a=>a.addEventListener('click',()=>drawerToggle(false)));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}});
+});
+
+applyTheme();applyLang();onScroll();runParallax();
+window.addEventListener('resize',runParallax);
+</script>
+</body>
+</html>
